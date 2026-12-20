@@ -1,0 +1,36 @@
+# Python Basics - Week 1
+
+## 1. Introduction to Python
+Python is a high-level programming language.
+
+## 2. Variables
+Variables store data.
+
+Example:
+name = "Anushka"
+age = 18
+
+## 3. Data Types
+- Integer
+- Float
+- String
+- Boolean
+- List
+- Tuple
+- Dictionary
+- Set
+
+## 4. Operators
+- Arithmetic
+- Comparison
+- Logical
+
+## 5. Decision Making
+- if
+- elif
+- else
+
+## 6. Loops
+- For loop
+- While loop
+-
