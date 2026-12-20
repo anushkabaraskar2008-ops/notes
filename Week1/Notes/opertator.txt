@@ -1,0 +1,23 @@
+PYTHON OPERATORS
+
+1. Arithmetic Operators:
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+% Modulus
+// Floor Division
+** Exponentiation
+
+2. Comparison Operators:
+== Equal
+!= Not Equal
+> Greater Than
+< Less Than
+>= Greater or Equal
+<= Less or Equal
+
+3. Logical Operators:
+and
+or
+not
