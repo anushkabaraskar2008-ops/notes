@@ -1,0 +1,33 @@
+PYTHON DATA TYPES - WEEK 1
+
+1. Integer (int)
+Stores whole numbers.
+Example: age = 18
+
+2. Float
+Stores decimal numbers.
+Example: price = 99.50
+
+3. String (str)
+Stores text.
+Example: name = "Anushka"
+
+4. Boolean (bool)
+Stores True or False.
+Example: is_student = True
+
+5. List
+Stores multiple values.
+Example: fruits = ["Apple", "Mango"]
+
+6. Tuple
+Stores multiple values.
+Example: numbers = (10, 20, 30)
+
+7. Dictionary
+Stores key-value pairs.
+Example: student = {"name": "Anushka", "age": 18}
+
+8. Set
+Stores unique values.
+Example: colors = {"Red", "Blue"}
