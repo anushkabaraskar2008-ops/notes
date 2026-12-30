@@ -1,7 +1,0 @@
-name='Anushka'
-age='18'
-city='pune'
-print("My name is",name)
-print("My age is",age)
-print("My city is",city)
-
